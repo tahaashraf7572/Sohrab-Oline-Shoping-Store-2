@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Sohrab — Premium Shopping, Pakistan Bhar Mein</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Announcement bar -->
+    <div class="announcement" id="announcement">
+      Cash on Delivery &nbsp;·&nbsp; Poore Pakistan Mein Delivery &nbsp;·&nbsp; Rs 5,000+ Par Free Delivery
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+      <div class="page-width header-inner">
+        <nav class="header-nav" aria-label="Main">
+          <button type="button" class="nav-link" data-nav-cat="Sab">Home</button>
+          <button type="button" class="nav-link" data-nav-cat="Fashion & Apparel">Fashion</button>
+          <button type="button" class="nav-link" data-nav-cat="Beauty & Skincare">Beauty</button>
+          <button type="button" class="nav-link" data-nav-cat="Mobile & Tech Accessories">Tech</button>
+          <button type="button" class="nav-link" data-nav-cat="Home, Kitchen & Gadgets">Home</button>
+        </nav>
+        <a class="header-logo" href="#" id="logo-home">SOHRAB</a>
+        <div class="header-icons">
+          <button type="button" class="icon-btn" id="btn-search" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="btn-account" aria-label="Account — Manage">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="btn-cart" aria-label="Cart">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1.2 12H6.2L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+            <span class="cart-bubble" id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+      <div class="search-bar page-width" id="search-bar" hidden>
+        <input id="header-search" type="search" placeholder="Search karein — serum, abaya, earbuds…" />
+        <button type="button" class="icon-btn" id="search-close" aria-label="Search band karein">✕</button>
+      </div>
+    </header>
+
+    <main id="view-store"></main>
+    <main id="view-product" hidden></main>
+    <main id="view-checkout" hidden></main>
+    <main id="view-manage" hidden></main>
+
+    <div id="drawer-root"></div>
+    <div id="toast" role="status" aria-live="polite" hidden></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="page-width footer-grid">
+        <div>
+          <p class="footer-logo">Sohrab</p>
+          <p class="footer-text">Premium shopping, Pakistan bhar mein. Fashion, beauty, tech aur home essentials — Cash on Delivery ke sath.</p>
+        </div>
+        <div>
+          <p class="footer-head">Shop</p>
+          <button type="button" class="footer-link" data-nav-cat="Fashion & Apparel">Fashion & Apparel</button>
+          <button type="button" class="footer-link" data-nav-cat="Beauty & Skincare">Beauty & Skincare</button>
+          <button type="button" class="footer-link" data-nav-cat="Mobile & Tech Accessories">Mobile & Tech</button>
+          <button type="button" class="footer-link" data-nav-cat="Home, Kitchen & Gadgets">Home & Kitchen</button>
+          <button type="button" class="footer-link" data-nav-cat="Health, Fitness & Baby Care">Health & Baby Care</button>
+        </div>
+        <div>
+          <p class="footer-head">Customer Care</p>
+          <p class="footer-text">Delivery: Rs 250 · Rs 5,000+ par free<br />Payment: Cash on Delivery<br />Order ke baad hamari team WhatsApp par confirm karti hai.</p>
+        </div>
+        <div>
+          <p class="footer-head">Newsletter</p>
+          <p class="footer-text">Naye products aur offers sab se pehle payein.</p>
+          <form id="newsletter-form" class="newsletter">
+            <input type="email" required placeholder="Email address" aria-label="Email address" />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom page-width">© Sohrab · Cash on Delivery · Poore Pakistan Mein Delivery</div>
+    </footer>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

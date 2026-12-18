@@ -1,0 +1,1 @@
+{"description":"Sohrab Markaz Store — standalone, zero-dependency Node.js store with Markaz CSV import and Cash on Delivery checkout.","engines":{"node":">=18"},"name":"sohrab-markaz-store","private":true,"scripts":{"dev":"node --watch server.js","start":"node server.js"},"type":"module","version":"1.0.0"}

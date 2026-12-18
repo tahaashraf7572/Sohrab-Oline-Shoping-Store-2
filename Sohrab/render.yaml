@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sohrab-store
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_KEY
+        sync: false
